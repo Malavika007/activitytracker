@@ -1,6 +1,6 @@
 // import { useState } from 'react'
 import './App.css';
-import { act, useState } from 'react';
+
 
 const activities: Record<string, number> = {
     "2026-08-20":2,
