@@ -1,0 +1,11 @@
+
+.form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-size: 32px;
+  font-weight: bold;
+  color: purple;
+  background-color: #f0eaff;
+}

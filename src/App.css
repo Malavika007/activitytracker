@@ -1,0 +1,89 @@
+body{
+    background-color: rgb(114, 189, 255);
+
+}
+
+.row {
+  display: flex;
+  gap: 4px;
+  margin: 0;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.square-level-0{
+   width: 18px;
+  height: 18px;
+  background-color:rgb(247, 243, 243);
+  border-radius: 2px;
+  border: 1px solid black;
+  color: black;
+  font-size: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  font-family: monospace;
+}
+
+.square-level-1{
+    width: 18px;
+  height: 18px;
+  background-color:rgb(227, 197, 255);
+  border-radius: 2px;
+  color: black;
+  font-size: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  font-family: monospace;
+}
+
+.square-level-2{
+    width: 18px;
+  height: 18px;
+  background-color: rgb(195, 132, 255);
+  border-radius: 2px;
+  color: black;
+  font-size: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+    border: 1px solid black;
+    font-family: monospace;
+}
+
+.square-level-3{
+    width: 18px;
+  height: 18px;
+  background-color: rgb(173, 86, 255);
+  border-radius: 2px;
+  color: black;
+  font-size: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+    border: 1px solid black;
+    font-family: monospace;
+}
+
+.square-level-4{
+    width: 18px;
+  height: 18px;
+  background-color: rgb(185, 48, 255);
+  border-radius: 2px;
+  color: black;
+  font-size: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+    border: 1px solid black;
+    font-family: monospace;
+}

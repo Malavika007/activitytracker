@@ -1,0 +1,51 @@
+// import { useState } from 'react'
+import './App.css'
+
+function App() {
+
+   function generateCalendar(year:number){
+      const dates = []
+      let date = new Date(year,0,1)
+
+      while(date.getFullYear() === year)
+      {
+        dates.push(new Date(date))
+        date.setDate(date.getDate()+1)
+      }
+
+      return dates;
+
+    }
+  const dates = generateCalendar(2026)
+  const firstDay = new Date(2026,0,1).getDay();
+
+    return (
+      
+   <>
+    
+
+    <div className="row">
+      {Array.from({length:53}).map((_,i)=>(
+        <div className="column" key={i}>
+
+          {Array.from({length:7}).map((_,j)=>{
+
+            const dateIndex = i*7+j-firstDay
+            const date = dates[dateIndex]
+            
+            const activity = Math.floor(Math.random()*5)
+
+            return (
+                          <div className={`square-level-${activity}`} key={j}>{date?.getDate()}</div>
+
+            )
+
+          })}
+        </div>
+      ))}
+    </div>
+    </>
+  )
+}
+
+export default App
